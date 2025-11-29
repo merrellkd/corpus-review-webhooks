@@ -1,0 +1,14 @@
+# Local development secrets
+# Copy to .dev.vars and fill in your values
+# NEVER commit .dev.vars!
+
+# Get from Stripe webhook endpoint settings
+STRIPE_WEBHOOK_SECRET=whsec_xxx
+
+# Get from Keygen dashboard
+KEYGEN_ACCOUNT_ID=xxx
+KEYGEN_PRODUCT_TOKEN=prod-xxx
+KEYGEN_INDIVIDUAL_POLICY_ID=xxx
+
+# Get from Resend dashboard
+RESEND_API_KEY=re_xxx
